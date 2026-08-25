@@ -1,0 +1,34 @@
+2026-07-10 16:33:02 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-10 16:33:02 | INFO     | ============================================================
+2026-07-10 16:33:02 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-10 16:33:02 | INFO     | ============================================================
+2026-07-10 16:34:53 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-10 16:34:53 | INFO     | ============================================================
+2026-07-10 16:34:53 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-10 16:34:53 | INFO     | ============================================================
+2026-07-10 16:36:27 | INFO     | [41609693536327] step=IDLE | msg='hi'
+2026-07-10 16:36:31 | INFO     | [41609693536327] step=PRODUCT_SELECT | msg='4'
+2026-07-10 16:36:36 | INFO     | [41609693536327] step=WEIGHT_SELECT | msg='5'
+2026-07-10 16:36:41 | INFO     | [41609693536327] step=NAME | msg='debanka'
+2026-07-10 16:36:47 | INFO     | [41609693536327] step=MOBILE | msg='9876543456'
+2026-07-10 16:36:59 | INFO     | [41609693536327] step=ADDRESS | msg='kolkata 700001'
+2026-07-10 16:37:02 | INFO     | [41609693536327] step=PAYMENT_METHOD | msg='2'
+2026-07-10 16:37:36 | INFO     | [41609693536327] step=PAYMENT | msg='claude'
+2026-07-10 16:37:36 | INFO     | ORDER CONFIRMED | phone=41609693536327 | order=A541147A | product=Pista | weight=1Kg | price=Rs.400 | txn=CLAUDE
+2026-07-10 16:57:24 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-10 16:57:24 | INFO     | ============================================================
+2026-07-10 16:57:24 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-10 16:57:24 | INFO     | ============================================================
+2026-07-10 16:57:36 | INFO     | [41609693536327@lid] step=IDLE | msg='hi'
+2026-07-10 16:57:40 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='1'
+2026-07-10 16:57:42 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='1'
+2026-07-10 16:57:46 | INFO     | [41609693536327@lid] step=NAME | msg='dd'
+2026-07-10 16:57:52 | INFO     | [41609693536327@lid] step=MOBILE | msg='5643234567'
+2026-07-10 16:57:57 | INFO     | [41609693536327@lid] step=ADDRESS | msg='899976'
+2026-07-10 16:58:09 | INFO     | [41609693536327@lid] step=ADDRESS | msg='krishnapur'
+2026-07-10 16:58:14 | INFO     | [41609693536327@lid] step=PAYMENT_METHOD | msg='1'
+2026-07-10 16:58:28 | INFO     | [41609693536327@lid] step=PAYMENT | msg='897654456'
+2026-07-10 16:58:42 | INFO     | [41609693536327@lid] step=PAYMENT | msg='879098765434'
+2026-07-10 16:58:43 | INFO     | ORDER CONFIRMED | phone=41609693536327@lid | order=0F00E35A | product=Khajoor | weight=100 Grms | price=Rs.50 | txn=879098765434
+2026-07-10 16:59:32 | INFO     | [135360810070066@lid] step=IDLE | msg='Hi'
+2026-07-10 16:59:37 | INFO     | [135360810070066@lid] step=PRODUCT_SELECT | msg='1'

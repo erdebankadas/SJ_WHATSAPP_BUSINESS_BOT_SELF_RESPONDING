@@ -1,0 +1,17 @@
+[
+  {
+    "order_id": "2EA8A9B0",
+    "phone": "41609693536327",
+    "cust_name": "subhadeep",
+    "cust_mobile": "9876543210",
+    "product": "Badam",
+    "weight": "1Kg",
+    "price": 500,
+    "address": "dankuni,kolkata 700001",
+    "txn_id": "987654321234",
+    "otp": "874803",
+    "date": "11-07-2026 12:10",
+    "delivery_status": "Delivered with OTP",
+    "timestamp": "2026-07-11T12:10:26.280289"
+  }
+]

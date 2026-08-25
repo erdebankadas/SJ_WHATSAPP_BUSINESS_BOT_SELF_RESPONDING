@@ -1,0 +1,18 @@
+2026-07-09 16:54:41 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-09 16:54:41 | INFO     | ============================================================
+2026-07-09 16:54:41 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-09 16:54:41 | INFO     | ============================================================
+2026-07-09 16:57:15 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-09 16:57:15 | INFO     | ============================================================
+2026-07-09 16:57:15 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-09 16:57:15 | INFO     | ============================================================
+2026-07-09 16:59:01 | INFO     | [41609693536327@lid] step=IDLE | msg='HI'
+2026-07-09 16:59:08 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='1'
+2026-07-09 16:59:14 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='3'
+2026-07-09 16:59:25 | INFO     | [41609693536327@lid] step=NAME | msg='DEBANKA DAS'
+2026-07-09 16:59:31 | INFO     | [41609693536327@lid] step=MOBILE | msg='98765434'
+2026-07-09 16:59:36 | INFO     | [41609693536327@lid] step=MOBILE | msg='9876543210'
+2026-07-09 16:59:48 | INFO     | [41609693536327@lid] step=ADDRESS | msg='Dankuni,pin 712311'
+2026-07-09 17:00:08 | INFO     | [41609693536327@lid] step=PAYMENT_METHOD | msg='1'
+2026-07-09 17:00:20 | INFO     | [41609693536327@lid] step=PAYMENT | msg='txn456479'
+2026-07-09 17:00:20 | INFO     | ORDER CONFIRMED | phone=41609693536327@lid | order=38D44968 | product=Khajoor | weight=500 Grms | price=Rs.250 | txn=TXN456479

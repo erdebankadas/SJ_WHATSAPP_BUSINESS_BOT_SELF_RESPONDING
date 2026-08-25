@@ -1,0 +1,15 @@
+
+
+cd sujan-v3\python
+pip install -r requirements.txt
+
+cd sujan-v3\bridge
+npm install
+
+
+Double-click START.bat
+
+Remove-Item -Recurse -Force D:\CODE_PY\27.06.2026\SUJAN2\sujan-v3\auth_info
+
+python exportlogs.py 2026-06-27
+python exportlogs.py 2026-06-25 2026-06-27

@@ -1,0 +1,15 @@
+{
+  "name": "sujan-whatsapp-bridge",
+  "version": "1.0.0",
+  "description": "WhatsApp Bridge for Sujan Dry Fruits Bot",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "qrcode": "^1.5.3",
+    "pino": "^9.0.0",
+    "axios": "^1.7.0"
+  }
+}

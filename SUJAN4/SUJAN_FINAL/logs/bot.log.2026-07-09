@@ -1,0 +1,67 @@
+2026-07-09 16:54:41 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-09 16:54:41 | INFO     | ============================================================
+2026-07-09 16:54:41 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-09 16:54:41 | INFO     | ============================================================
+2026-07-09 16:57:15 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-09 16:57:15 | INFO     | ============================================================
+2026-07-09 16:57:15 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-09 16:57:15 | INFO     | ============================================================
+2026-07-09 16:59:01 | INFO     | [41609693536327@lid] step=IDLE | msg='HI'
+2026-07-09 16:59:08 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='1'
+2026-07-09 16:59:14 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='3'
+2026-07-09 16:59:25 | INFO     | [41609693536327@lid] step=NAME | msg='DEBANKA DAS'
+2026-07-09 16:59:31 | INFO     | [41609693536327@lid] step=MOBILE | msg='98765434'
+2026-07-09 16:59:36 | INFO     | [41609693536327@lid] step=MOBILE | msg='9876543210'
+2026-07-09 16:59:48 | INFO     | [41609693536327@lid] step=ADDRESS | msg='Dankuni,pin 712311'
+2026-07-09 17:00:08 | INFO     | [41609693536327@lid] step=PAYMENT_METHOD | msg='1'
+2026-07-09 17:00:20 | INFO     | [41609693536327@lid] step=PAYMENT | msg='txn456479'
+2026-07-09 17:00:20 | INFO     | ORDER CONFIRMED | phone=41609693536327@lid | order=38D44968 | product=Khajoor | weight=500 Grms | price=Rs.250 | txn=TXN456479
+2026-07-09 17:10:59 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-09 17:10:59 | INFO     | ============================================================
+2026-07-09 17:10:59 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-09 17:10:59 | INFO     | ============================================================
+2026-07-09 17:14:33 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-09 17:14:33 | INFO     | ============================================================
+2026-07-09 17:14:33 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-09 17:14:33 | INFO     | ============================================================
+2026-07-09 17:15:43 | INFO     | [41609693536327] step=IDLE | msg='HI'
+2026-07-09 17:15:49 | INFO     | [41609693536327] step=PRODUCT_SELECT | msg='5'
+2026-07-09 17:15:54 | INFO     | [41609693536327] step=WEIGHT_SELECT | msg='4'
+2026-07-09 17:16:00 | INFO     | [41609693536327] step=NAME | msg='DEB'
+2026-07-09 17:16:07 | INFO     | [41609693536327] step=MOBILE | msg='987654320'
+2026-07-09 17:16:16 | INFO     | [41609693536327] step=MOBILE | msg='9876543210'
+2026-07-09 17:16:25 | INFO     | [41609693536327] step=ADDRESS | msg='DANKUNI 712311'
+2026-07-09 17:16:29 | INFO     | [41609693536327] step=PAYMENT_METHOD | msg='2'
+2026-07-09 17:16:37 | INFO     | [41609693536327] step=PAYMENT | msg='TXN2345678'
+2026-07-09 17:16:37 | INFO     | ORDER CONFIRMED | phone=41609693536327 | order=E6DC1EB6 | product=Pitambari | weight=750 Grms | price=Rs.450 | txn=TXN2345678
+2026-07-09 17:41:46 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-09 17:41:46 | INFO     | ============================================================
+2026-07-09 17:41:46 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-09 17:41:46 | INFO     | ============================================================
+2026-07-09 17:42:37 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-09 17:42:37 | INFO     | ============================================================
+2026-07-09 17:42:37 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-09 17:42:37 | INFO     | ============================================================
+2026-07-09 17:43:59 | INFO     | [41609693536327] step=IDLE | msg='hi'
+2026-07-09 17:44:04 | INFO     | [41609693536327] step=PRODUCT_SELECT | msg='3'
+2026-07-09 17:44:17 | INFO     | [41609693536327] step=WEIGHT_SELECT | msg='4'
+2026-07-09 17:44:24 | INFO     | [41609693536327] step=NAME | msg='debdas'
+2026-07-09 17:44:30 | INFO     | [41609693536327] step=MOBILE | msg='0987654321'
+2026-07-09 17:44:46 | INFO     | [41609693536327] step=ADDRESS | msg='kalipur,dankunipin 712311'
+2026-07-09 17:44:51 | INFO     | [41609693536327] step=PAYMENT_METHOD | msg='1'
+2026-07-09 17:45:01 | INFO     | [41609693536327] step=PAYMENT | msg='txn8765'
+2026-07-09 17:45:01 | INFO     | ORDER CONFIRMED | phone=41609693536327 | order=8F537291 | product=Akhrot | weight=1Kg | price=Rs.600 | txn=TXN8765
+2026-07-09 17:45:34 | INFO     | [87218068688902] step=IDLE | msg='24krt gold dust plated chocker😍'
+2026-07-09 17:52:41 | INFO     | Loaded 5 products: ['Khajoor', 'Badam', 'Akhrot', 'Pista', 'Pitambari']
+2026-07-09 17:52:41 | INFO     | ============================================================
+2026-07-09 17:52:41 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-07-09 17:52:41 | INFO     | ============================================================
+2026-07-09 17:53:51 | INFO     | [41609693536327] step=IDLE | msg='hi'
+2026-07-09 17:53:54 | INFO     | [41609693536327] step=PRODUCT_SELECT | msg='5'
+2026-07-09 17:53:57 | INFO     | [41609693536327] step=WEIGHT_SELECT | msg='1'
+2026-07-09 17:54:04 | INFO     | [41609693536327] step=NAME | msg='dipita das'
+2026-07-09 17:54:08 | INFO     | [41609693536327] step=MOBILE | msg='9087654323'
+2026-07-09 17:54:20 | INFO     | [41609693536327] step=ADDRESS | msg='garalgacha,pin 712311'
+2026-07-09 17:54:24 | INFO     | [41609693536327] step=PAYMENT_METHOD | msg='2'
+2026-07-09 17:54:30 | INFO     | [41609693536327] step=PAYMENT | msg='txn345678'
+2026-07-09 17:54:30 | INFO     | ORDER CONFIRMED | phone=41609693536327 | order=B78D8995 | product=Pitambari | weight=100 Grms | price=Rs.300 | txn=TXN345678

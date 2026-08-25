@@ -1,0 +1,26 @@
+2026-07-10 17:47:17 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-07-10 17:47:17 | INFO     | ============================================================
+2026-07-10 17:47:17 | INFO     |   SUJAN DRY FRUITS - WhatsApp Bot v6
+2026-07-10 17:47:17 | INFO     | ============================================================
+2026-07-10 17:54:46 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-07-10 17:54:46 | INFO     | ============================================================
+2026-07-10 17:54:46 | INFO     |   SUJAN DRY FRUITS - WhatsApp Bot v6
+2026-07-10 17:54:46 | INFO     | ============================================================
+2026-07-10 17:55:59 | INFO     | [41609693536327] step=IDLE | msg='HI'
+2026-07-10 17:56:06 | INFO     | [41609693536327] step=PRODUCT_SELECT | msg='1'
+2026-07-10 17:56:10 | INFO     | [41609693536327] step=WEIGHT_SELECT | msg='3'
+2026-07-10 17:56:21 | INFO     | [41609693536327] step=NAME | msg='DASDEBAN'
+2026-07-10 17:56:26 | INFO     | [41609693536327] step=MOBILE | msg='90876'
+2026-07-10 17:56:33 | INFO     | [41609693536327] step=MOBILE | msg='9876543210'
+2026-07-10 17:56:41 | INFO     | [41609693536327] step=ADDRESS | msg='DANKUNI 89765'
+2026-07-10 17:56:50 | INFO     | [41609693536327] step=PAYMENT_METHOD | msg='1'
+2026-07-10 17:56:59 | INFO     | [41609693536327] step=PAYMENT | msg='897656'
+2026-07-10 17:57:06 | INFO     | [41609693536327] step=PAYMENT | msg='908987656789'
+2026-07-10 17:57:06 | INFO     | ORDER CONFIRMED | phone=41609693536327 | order=4B6BC5C9 | product=Khajoor | weight=500 Grms | price=Rs.250 | txn=908987656789 | otp=637247
+2026-07-10 17:58:53 | INFO     | [135360810070066] step=IDLE | msg='Delivery'
+2026-07-10 17:58:54 | INFO     | [135360810070066] step=IDLE | msg='Delivery'
+2026-07-10 17:59:16 | INFO     | [135360810070066] step=IDLE | msg='Delivery opt'
+2026-07-10 17:59:34 | INFO     | [135360810070066] step=IDLE | msg='Deliveryotp'
+2026-07-10 18:00:34 | INFO     | [135360810070066] step=DELIV_OTP_MOBILE | msg='9876543210'
+2026-07-10 18:00:58 | INFO     | [135360810070066] step=DELIV_OTP_VERIFY | msg='637247'
+2026-07-10 18:00:58 | INFO     | DELIVERED WITH OTP | order=4B6BC5C9 | mobile=9876543210

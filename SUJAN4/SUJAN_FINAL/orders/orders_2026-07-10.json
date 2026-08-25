@@ -1,0 +1,28 @@
+[
+  {
+    "order_id": "A541147A",
+    "phone": "41609693536327",
+    "cust_name": "debanka",
+    "cust_mobile": "9876543456",
+    "product": "Pista",
+    "weight": "1Kg",
+    "price": 400,
+    "address": "kolkata 700001",
+    "txn_id": "CLAUDE",
+    "date": "10-07-2026 16:37",
+    "timestamp": "2026-07-10T16:37:36.486414"
+  },
+  {
+    "order_id": "0F00E35A",
+    "phone": "41609693536327@lid",
+    "cust_name": "dd",
+    "cust_mobile": "5643234567",
+    "product": "Khajoor",
+    "weight": "100 Grms",
+    "price": 50,
+    "address": "krishnapur",
+    "txn_id": "879098765434",
+    "date": "10-07-2026 16:58",
+    "timestamp": "2026-07-10T16:58:42.994474"
+  }
+]

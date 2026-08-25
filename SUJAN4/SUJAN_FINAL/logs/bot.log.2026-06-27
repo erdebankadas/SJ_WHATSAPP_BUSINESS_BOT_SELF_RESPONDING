@@ -1,0 +1,82 @@
+2026-06-27 14:20:54 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-06-27 14:20:54 | INFO     | ============================================================
+2026-06-27 14:20:54 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-06-27 14:20:54 | INFO     | ============================================================
+2026-06-27 14:22:03 | INFO     | [41609693536327@lid] step=IDLE | msg='hi'
+2026-06-27 14:22:07 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='1'
+2026-06-27 14:22:11 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='2\'
+2026-06-27 14:22:14 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='2'
+2026-06-27 14:22:26 | INFO     | [41609693536327@lid] step=ADDRESS | msg='debankadas dankuni hooghly'
+2026-06-27 14:23:25 | INFO     | [41609693536327@lid] step=PAYMENT | msg='t67585959'
+2026-06-27 14:23:25 | INFO     | ORDER CONFIRMED | phone=41609693536327@lid | order=9DB5C5C1 | product=Khajoor | weight=250 Grms | price=Rs.200 | txn=T67585959
+2026-06-27 14:28:00 | INFO     | [41609693536327@lid] step=IDLE | msg='hi'
+2026-06-27 14:28:03 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='1'
+2026-06-27 14:28:06 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='1'
+2026-06-27 14:28:14 | INFO     | [41609693536327@lid] step=ADDRESS | msg='dsgfghghjagjdkhjkdhcjkdhj'
+2026-06-27 14:29:24 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-06-27 14:29:24 | INFO     | ============================================================
+2026-06-27 14:29:24 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-06-27 14:29:24 | INFO     | ============================================================
+2026-06-27 14:29:36 | INFO     | [41609693536327@lid] step=IDLE | msg='hi'
+2026-06-27 14:29:39 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='1'
+2026-06-27 14:29:42 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='1'
+2026-06-27 14:29:46 | INFO     | [41609693536327@lid] step=ADDRESS | msg='dghvchjdsbchjbsdkjchnj'
+2026-06-27 14:30:01 | INFO     | [41609693536327@lid] step=PAYMENT | msg='1'
+2026-06-27 14:35:16 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-06-27 14:35:16 | INFO     | ============================================================
+2026-06-27 14:35:16 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-06-27 14:35:16 | INFO     | ============================================================
+2026-06-27 14:35:46 | INFO     | [41609693536327@lid] step=IDLE | msg='hi'
+2026-06-27 14:35:48 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='1'
+2026-06-27 14:35:51 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='1'
+2026-06-27 14:35:55 | INFO     | [41609693536327@lid] step=ADDRESS | msg='ghvchjbdjcbjksdbnjkwdndj'
+2026-06-27 14:36:01 | INFO     | [41609693536327@lid] step=PAYMENT_METHOD | msg='1'
+2026-06-27 14:40:08 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-06-27 14:40:08 | INFO     | ============================================================
+2026-06-27 14:40:08 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-06-27 14:40:08 | INFO     | ============================================================
+2026-06-27 14:40:20 | INFO     | [41609693536327@lid] step=IDLE | msg='hi'
+2026-06-27 14:40:23 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='1'
+2026-06-27 14:40:26 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='1'
+2026-06-27 14:40:31 | INFO     | [41609693536327@lid] step=ADDRESS | msg='gdxghwghjbdjkwhnk'
+2026-06-27 14:40:35 | INFO     | [41609693536327@lid] step=PAYMENT_METHOD | msg='1'
+2026-06-27 14:46:57 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-06-27 14:46:57 | INFO     | ============================================================
+2026-06-27 14:46:57 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-06-27 14:46:57 | INFO     | ============================================================
+2026-06-27 14:47:11 | INFO     | [41609693536327@lid] step=IDLE | msg='hi'
+2026-06-27 14:47:15 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='2'
+2026-06-27 14:47:20 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='2'
+2026-06-27 14:47:28 | INFO     | [41609693536327@lid] step=NAME | msg='debanka das'
+2026-06-27 14:47:32 | INFO     | [41609693536327@lid] step=MOBILE | msg='98765'
+2026-06-27 14:47:41 | INFO     | [41609693536327@lid] step=MOBILE | msg='9475333538'
+2026-06-27 14:47:59 | INFO     | [41609693536327@lid] step=ADDRESS | msg='daspara,dankuni,hooghly ,712311'
+2026-06-27 14:48:04 | INFO     | [41609693536327@lid] step=PAYMENT_METHOD | msg='2'
+2026-06-27 14:48:14 | INFO     | [41609693536327@lid] step=PAYMENT | msg='t88764748'
+2026-06-27 14:48:14 | INFO     | ORDER CONFIRMED | phone=41609693536327@lid | order=53A23383 | product=Badam | weight=250 Grms | price=Rs.250 | txn=T88764748
+2026-06-27 14:52:27 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-06-27 14:52:27 | INFO     | ============================================================
+2026-06-27 14:52:27 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-06-27 14:52:27 | INFO     | ============================================================
+2026-06-27 14:52:40 | INFO     | [41609693536327@lid] step=IDLE | msg='hi'
+2026-06-27 14:52:43 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='3'
+2026-06-27 14:52:48 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='3'
+2026-06-27 14:52:53 | INFO     | [41609693536327@lid] step=NAME | msg='hghgbhdf'
+2026-06-27 14:52:58 | INFO     | [41609693536327@lid] step=MOBILE | msg='9876543456'
+2026-06-27 14:53:08 | INFO     | [41609693536327@lid] step=ADDRESS | msg='fwgyjgukhijewilfjok87764'
+2026-06-27 14:53:12 | INFO     | [41609693536327@lid] step=PAYMENT_METHOD | msg='1'
+2026-06-27 14:53:24 | INFO     | [41609693536327@lid] step=PAYMENT | msg='t778858'
+2026-06-27 14:53:24 | INFO     | ORDER CONFIRMED | phone=41609693536327@lid | order=40E2C569 | product=Akhrot | weight=500 Grms | price=Rs.300 | txn=T778858
+2026-06-27 14:57:13 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-06-27 14:57:13 | INFO     | ============================================================
+2026-06-27 14:57:13 | INFO     |   SUJAN DRY FRUITS — WhatsApp Bot Starting
+2026-06-27 14:57:13 | INFO     | ============================================================
+2026-06-27 14:57:25 | INFO     | [41609693536327@lid] step=IDLE | msg='hi'
+2026-06-27 14:57:28 | INFO     | [41609693536327@lid] step=PRODUCT_SELECT | msg='1'
+2026-06-27 14:57:32 | INFO     | [41609693536327@lid] step=WEIGHT_SELECT | msg='2'
+2026-06-27 14:57:37 | INFO     | [41609693536327@lid] step=NAME | msg='ghwdvxhjw'
+2026-06-27 14:57:42 | INFO     | [41609693536327@lid] step=MOBILE | msg='9876543212'
+2026-06-27 14:57:46 | INFO     | [41609693536327@lid] step=ADDRESS | msg='wdgtxjwehygbkjhwkjnk'
+2026-06-27 14:57:49 | INFO     | [41609693536327@lid] step=PAYMENT_METHOD | msg='2'
+2026-06-27 14:57:54 | INFO     | [41609693536327@lid] step=PAYMENT | msg='t78678673'
+2026-06-27 14:57:54 | INFO     | ORDER CONFIRMED | phone=41609693536327@lid | order=9EE8834F | product=Khajoor | weight=250 Grms | price=Rs.200 | txn=T78678673

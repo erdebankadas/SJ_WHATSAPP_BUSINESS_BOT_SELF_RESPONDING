@@ -1,0 +1,23 @@
+2026-07-11 12:04:32 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-07-11 12:04:32 | INFO     | ============================================================
+2026-07-11 12:04:32 | INFO     |   SUJAN DRY FRUITS - WhatsApp Bot v6
+2026-07-11 12:04:32 | INFO     | ============================================================
+2026-07-11 12:07:44 | INFO     | Loaded 3 products: ['Khajoor', 'Badam', 'Akhrot']
+2026-07-11 12:07:44 | INFO     | ============================================================
+2026-07-11 12:07:44 | INFO     |   SUJAN DRY FRUITS - WhatsApp Bot v6
+2026-07-11 12:07:44 | INFO     | ============================================================
+2026-07-11 12:08:41 | INFO     | [41609693536327] step=IDLE | msg='hi'
+2026-07-11 12:08:50 | INFO     | [41609693536327] step=PRODUCT_SELECT | msg='2'
+2026-07-11 12:08:58 | INFO     | [41609693536327] step=WEIGHT_SELECT | msg='4'
+2026-07-11 12:09:10 | INFO     | [41609693536327] step=NAME | msg='subhadeep'
+2026-07-11 12:09:19 | INFO     | [41609693536327] step=MOBILE | msg='98765434'
+2026-07-11 12:09:28 | INFO     | [41609693536327] step=MOBILE | msg='9876543210'
+2026-07-11 12:09:48 | INFO     | [41609693536327] step=ADDRESS | msg='dankuni,kolkata 700001'
+2026-07-11 12:09:55 | INFO     | [41609693536327] step=PAYMENT_METHOD | msg='1'
+2026-07-11 12:10:18 | INFO     | [41609693536327] step=PAYMENT | msg='987676443'
+2026-07-11 12:10:26 | INFO     | [41609693536327] step=PAYMENT | msg='987654321234'
+2026-07-11 12:10:26 | INFO     | ORDER CONFIRMED | phone=41609693536327 | order=2EA8A9B0 | product=Badam | weight=1Kg | price=Rs.500 | txn=987654321234 | otp=874803
+2026-07-11 12:14:00 | INFO     | [175483908059345] step=IDLE | msg='DeliveryOTP'
+2026-07-11 12:14:25 | INFO     | [175483908059345] step=DELIV_OTP_MOBILE | msg='9876543210'
+2026-07-11 12:14:52 | INFO     | [175483908059345] step=DELIV_OTP_VERIFY | msg='874803'
+2026-07-11 12:14:52 | INFO     | DELIVERED WITH OTP | order=2EA8A9B0 | mobile=9876543210

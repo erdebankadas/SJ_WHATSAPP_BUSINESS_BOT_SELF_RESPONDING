@@ -1,0 +1,17 @@
+[
+  {
+    "order_id": "4B6BC5C9",
+    "phone": "41609693536327",
+    "cust_name": "DASDEBAN",
+    "cust_mobile": "9876543210",
+    "product": "Khajoor",
+    "weight": "500 Grms",
+    "price": 250,
+    "address": "DANKUNI 89765",
+    "txn_id": "908987656789",
+    "otp": "637247",
+    "date": "10-07-2026 17:57",
+    "delivery_status": "Delivered with OTP",
+    "timestamp": "2026-07-10T17:57:06.386306"
+  }
+]
